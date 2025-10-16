@@ -24,9 +24,9 @@ services:
         depends_on:
             - local_db
     local_db:
-        image: 'mysql/mysql-server:8.0'
+        image: 'mysql:5.7.16'
         ports:
-            - '${FORWARD_DB_PORT:-3306}:3306'
+            - '${FORWARD_DB_PORT:-3307}:3306'
         environment:
             MYSQL_ROOT_PASSWORD: '${DB_PASSWORD}'
             MYSQL_ROOT_HOST: '%'
